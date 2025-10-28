@@ -1,0 +1,20 @@
+01 - Create JSON Object For Questions (true)
+02 - Start Creating HTML Markup (true)
+03 - Add Dummy Data (true)
+04 - Create The Styling (true)
+05 - Fetch Number of Questions From JSON Object (true)
+06 - Show Questions Count + Questions Category (true)
+07 - Show The Number Of Bullets Depend On Questions Count (true)
+08 - Set The Number For The Right and Wrong Answers (true)
+09 - Create Countdown Timer 
+10 - Fetch The Questions From The JSON Object  (true)
+11 -  Show First Question  (true)
+12 - Check Answer and Hide Question Then Show Next One (true)
+13 - If The Time End, Mark The Question As Wrong and Show Next Question 
+14 - Add Class On Bullet After Answering The Question  
+15 - If Questions Finished Show The Result (true)
+
+Ideas 
+- Many JSON Objects and Choose Language
+- Add Many Questions and Choose Only 10 Randomly
+- Randomize Answers ( )
